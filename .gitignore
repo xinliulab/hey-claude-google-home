@@ -1,0 +1,17 @@
+# ESP32 build
+esp32/build/
+esp32/managed_components/
+esp32/dependencies.lock
+esp32/sdkconfig
+esp32/sdkconfig.old
+# Mac: made on each computer, never publish
+macbook/venv/
+macbook/empty/
+macbook/voice.wav
+macbook/voice.txt
+macbook/stop
+*.log
+log.txt
+log.old
+__pycache__/
+.DS_Store

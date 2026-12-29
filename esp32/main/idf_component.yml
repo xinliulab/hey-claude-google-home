@@ -1,0 +1,5 @@
+dependencies:
+  idf: ">=5.3"
+  espressif/esp-tflite-micro: "1.4.4"
+  espressif/esp-nn: "1.6.0"
+  esphome/esp-micro-speech-features: "1.2.3"
